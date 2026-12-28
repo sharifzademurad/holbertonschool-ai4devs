@@ -12,7 +12,7 @@ All fixes were tested with assertions (Python, JavaScript, C++).
 - **Input**: [1,2,3,4,5], n=0
 - **Expected Output**: []
 - **Actual Output**: [] ✅
-- **Manual Tweaks**: None
+- **Manual Tweaks**: Kept the original loop and used max(0, len(items) - n) instead of slicing.
 
 ## Bug 2 - bug2_fixed.js
 - **Input**: [40,50,30], taxRate=0.1
